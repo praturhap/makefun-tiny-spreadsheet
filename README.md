@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/praturhap/makefun-tiny-spreadsheet/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/praturhap/makefun-tiny-spreadsheet/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
 
-A tiny spreadsheet evaluator: formulas are transpiled to JavaScript, and the whole program is Brotli-compressed into a 1809-byte `main.ts`. It answers the 10 workbooks of a set under make.fun's formula SPEC (see the bounty kit).
+A tiny spreadsheet evaluator: formulas are transpiled to JavaScript, and the whole program is Brotli-compressed into a 2437-byte `main.ts`. It answers the 10 workbooks of a set under make.fun's formula SPEC (see the bounty kit).
 
 Bounty: https://make.fun/bounty/tiny-spreadsheet-01-run-20261201
 
